@@ -1,0 +1,111 @@
+{
+  "generated_at": "2026-03-31T23:23:07.532851",
+  "summary": {
+    "total_wallets": 5,
+    "flagged_count": 3,
+    "clean_count": 2,
+    "flag_rate": 60.0
+  },
+  "flagged_wallets": [
+    "0xBOT1...1111",
+    "0xBOT2...2222",
+    "0xSUSP...3333"
+  ],
+  "wallet_results": {
+    "0xf39F...2266": {
+      "wallet": "0xf39F...2266",
+      "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "suspicion_score": 0,
+      "risk_level": "\ud83d\udfe2 LOW",
+      "is_flagged": false,
+      "flags": [],
+      "details": {
+        "speed_score": 0,
+        "frequency_score": 0,
+        "multi_round_score": 0,
+        "new_wallet_score": 0
+      },
+      "total_entries": 2,
+      "rounds_participated": 2,
+      "avg_time_between_entries": 1800
+    },
+    "0x7099...79C8": {
+      "wallet": "0x7099...79C8",
+      "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+      "suspicion_score": 0,
+      "risk_level": "\ud83d\udfe2 LOW",
+      "is_flagged": false,
+      "flags": [],
+      "details": {
+        "speed_score": 0,
+        "frequency_score": 0,
+        "multi_round_score": 0,
+        "new_wallet_score": 0
+      },
+      "total_entries": 1,
+      "rounds_participated": 1,
+      "avg_time_between_entries": 0
+    },
+    "0xBOT1...1111": {
+      "wallet": "0xBOT1...1111",
+      "address": "0xBOT111111111111111111111111111111111111",
+      "suspicion_score": 100,
+      "risk_level": "\ud83d\udd34 CRITICAL",
+      "is_flagged": true,
+      "flags": [
+        "\u26a1 Entries too fast (2.0s avg) \u2014 possible bot",
+        "\ud83d\udd04 5 entries in single round \u2014 suspicious frequency",
+        "\ud83c\udd95 Max entries reached immediately \u2014 possible bot account"
+      ],
+      "details": {
+        "speed_score": 50,
+        "frequency_score": 30,
+        "multi_round_score": 0,
+        "new_wallet_score": 20
+      },
+      "total_entries": 5,
+      "rounds_participated": 1,
+      "avg_time_between_entries": 2
+    },
+    "0xBOT2...2222": {
+      "wallet": "0xBOT2...2222",
+      "address": "0xBOT222222222222222222222222222222222222",
+      "suspicion_score": 75,
+      "risk_level": "\ud83d\udfe0 HIGH",
+      "is_flagged": true,
+      "flags": [
+        "\u26a1 Entries too fast (10.0s avg) \u2014 possible bot",
+        "\ud83d\udcca Entered 5 rounds with very short gaps \u2014 automated behavior",
+        "\ud83c\udd95 Max entries reached immediately \u2014 possible bot account"
+      ],
+      "details": {
+        "speed_score": 30,
+        "frequency_score": 0,
+        "multi_round_score": 25,
+        "new_wallet_score": 20
+      },
+      "total_entries": 5,
+      "rounds_participated": 5,
+      "avg_time_between_entries": 10
+    },
+    "0xSUSP...3333": {
+      "wallet": "0xSUSP...3333",
+      "address": "0xSUSP33333333333333333333333333333333333",
+      "suspicion_score": 50,
+      "risk_level": "\ud83d\udfe0 HIGH",
+      "is_flagged": true,
+      "flags": [
+        "\u26a1 Entries too fast (1.0s avg) \u2014 possible bot"
+      ],
+      "details": {
+        "speed_score": 50,
+        "frequency_score": 0,
+        "multi_round_score": 0,
+        "new_wallet_score": 0
+      },
+      "total_entries": 2,
+      "rounds_participated": 1,
+      "avg_time_between_entries": 1
+    }
+  }
+}
